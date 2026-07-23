@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "DalaVoice",
+    "slug": "dalavoice",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "dalavoice",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F0F0F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.dalavoice.app",
+      "buildNumber": "2",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "DalaVoice needs Photos access to import Dala screenshots.",
+        "NSMicrophoneUsageDescription": "DalaVoice uses audio session for Dala voiceover playback.",
+        "UIBackgroundModes": [
+          "audio",
+          "audio"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-apple-authentication",
+      "expo-av",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "DalaVoice needs access to Photos to import Dala screenshots."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "16.4"
+          }
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "89c8fd92-e898-44f4-92f1-04263b442a11"
+      }
+    },
+    "android": {
+      "package": "com.dalavoice.app"
+    }
+  }
+}
